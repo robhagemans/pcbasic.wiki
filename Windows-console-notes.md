@@ -1,7 +1,5 @@
-
-#### Windows console notes ####
-
 When using PC-BASIC with a text-based interface on Windows, please note:
+
 - You need to set the console font to one of the TrueType fonts, for example Lucida Console.
   The raster fonts will not display non-ASCII letters correctly.
 
