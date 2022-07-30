@@ -2,7 +2,7 @@
 Packaging workflow
 ==================
 
-- install Python 3.7.9 using python.org installer
+- install Python 3.7.9 using python.org installer (Mac, Windows) or through apt (Linux)
 - build tools (see BUILD.md): install from pip 
   - Mac: use `Pillow=6.0.0`
 
@@ -10,7 +10,7 @@ Packaging workflow
   - install from pip (all platforms?)
 
 - `pyaudio`
-  - Linux: install from pip
+  - Linux: install from pip, first install `portaudio-19` using apt. Otherwise pip needs `portaudio-19-dev` and `python3.7-dev` to compile the PortAudio library.
   - Windows: use prebuilt wheel from https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio
 
 - `pyparallel`
